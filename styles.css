@@ -1,0 +1,49 @@
+body {
+   text-align: center;
+}
+
+h1 {
+    padding-top: 15px;
+  
+}
+
+input[type="button"]  {
+    border-radius: 10px;
+    border: none;
+    box-shadow: none;
+    background-color: rgb(80, 98, 255);
+    color: white;
+    padding: 10px 10px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 12px;
+    margin: 2px 2px;
+    cursor: pointer;
+}
+
+.result {
+    font-size: 20px;
+    font-weight: bold;
+    color: blue;
+}
+.result li,
+.result a {
+    font-size: 14px;
+}
+
+
+.butterfly {
+    display: inline-block; 
+    font-family: sans-serif;
+}
+
+#p1 {
+    display: inline-block;
+    padding: 4px 8px;
+}
+ul {
+    text-align: left;
+    display: inline-block;
+    padding-bottom: 20px;
+}
